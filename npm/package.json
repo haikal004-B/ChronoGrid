@@ -1,0 +1,29 @@
+{
+  "name": "chronogrid",
+  "version": "0.1.0",
+  "description": "Cross-platform terminal schedule monitor",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/haikal004-B/ChronoGrid.git"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "chronogrid": "./bin/chronogrid.js"
+  },
+  "files": [
+    "bin/chronogrid.js",
+    "README.md"
+  ],
+  "optionalDependencies": {
+    "chronogrid-linux-x64": "0.1.0",
+    "chronogrid-linux-arm64": "0.1.0",
+    "chronogrid-darwin-x64": "0.1.0",
+    "chronogrid-darwin-arm64": "0.1.0",
+    "chronogrid-win32-x64": "0.1.0"
+  }
+}
