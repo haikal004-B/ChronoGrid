@@ -1,0 +1,5 @@
+/target
+/dist/
+/.local-test/
+/npm/node_modules/
+/npm/platforms/*/bin/
