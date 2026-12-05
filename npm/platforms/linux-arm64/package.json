@@ -1,0 +1,12 @@
+{
+  "name": "chronogrid-linux-arm64",
+  "version": "0.1.0",
+  "description": "ChronoGrid terminal binary for Linux ARM64",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/haikal004-B/ChronoGrid.git"
+  },
+  "os": ["linux"],
+  "cpu": ["arm64"],
+  "files": ["bin/chronogrid"]
+}
